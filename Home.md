@@ -1,5 +1,10 @@
 # Escola Sabatina Relógio wiki!
 
+### Instalação
+* Faça o download do instalador (setup.exe) neste link: [Escola Sabatina Relógio](https://github.com/quenazsoares/EscolaSabatinaRelogio/blob/master/Escola%20Sabatina%20Rel%C3%B3gio/Install/setup.exe?raw=true) 
+* Abra o instalador, pode ocorrer de o windows identificar como vírus isso ocorre pois ainda não foi possível assinar o instalador, nesse caso clique em 'executar assim mesmo' (se esse botão não aparecer é necessário clicar no texto 'Mas informações').
+* Selecione se quer criar um atalho na área de trabalho e clique em avançar -> instalar -> concluir
+
 ### Utilização  
 * Lembre-se de configurar ou definir uma configuração padrão antes de iniciar o alarme/contador regressivo, para isto clique no menu CONFIGURAR; 
 * No menu CONFIGURAR também é possível definir um horário padrão para o término da Escola Sabatina, de modo que não será necessário configurar o horário a cada inicialização do programa. 
