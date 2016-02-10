@@ -2,7 +2,7 @@
 
 ### Instalação
 * Faça o download do instalador (setup.exe) neste link: [Escola Sabatina Relógio](https://github.com/quenazsoares/EscolaSabatinaRelogio/blob/master/Escola%20Sabatina%20Rel%C3%B3gio/Install/setup.exe?raw=true) 
-* Abra o instalador, pode ocorrer de o windows identificar como vírus isso ocorre pois ainda não foi possível assinar o instalador, nesse caso clique em 'executar assim mesmo' (se esse botão não aparecer é necessário clicar no texto 'Mas informações').
+* Abra o instalador, pode ocorrer de o windows identificar como vírus isso ocorre pois ainda não foi possível assinar o instalador, nesse caso clique em 'executar assim mesmo' (se esse botão não aparecer é necessário clicar no texto 'Mais informações').
 * Selecione se quer criar um atalho na área de trabalho e clique em avançar -> instalar -> concluir
 
 ### Utilização  
