@@ -11,5 +11,4 @@
 * O menu EXIBIR serve para selecionar se o relógio e o mostrador de minutos restantes serão visíveis, recomenda-se que o relógio e o mostrador de minutos restantes sejam exibidos em telas que apenas os professores irão ver. 
 
 # Crédito dos áudios: 
-[Blog do Daniel Gonçalves](http://daniellocutor.com.br/) 
-![Logo Blog Daniel Gonçalves](http://daniellocutor.siteprofissional.com/blog/wp-content/uploads/2011/11/logocentro-sem-sombra3.png)
+[Blog do Daniel Gonçalves ![Logo Blog Daniel Gonçalves](http://daniellocutor.siteprofissional.com/blog/wp-content/uploads/2011/11/logocentro-sem-sombra3.png)](http://daniellocutor.com.br/) 
